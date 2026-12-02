@@ -1,6 +1,10 @@
 # SolCheck — Plain-English Solana Pre-Swap Safety & Wallet Companion
 
 > Built for the **CoinGecko × Superteam "Long Tail" Hackathon** (**Consumer Apps Track**, Dec 1–15, 2026).
+>
+> - **Live App:** https://solcheck-weld.vercel.app
+> - **Demo Video:** https://youtu.be/8RuE6kP11cU
+> - **Solana Action / Blink Endpoint:** https://solcheck-weld.vercel.app/api/actions/check?mint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN
 
 **SolCheck** helps everyday Solana users check any token **before** they swap — with zero chart jargon or 10-tab dashboards. Paste a Solana token mint address (or connect Phantom/Solflare) to get an instant traffic-light safety verdict (`Looks Safe to Swap`, `Proceed with Caution`, or `High Risk — Think Twice`), plain-English risk checks, swap-size slippage warnings, a wallet portfolio audit, and a shareable **Solana Action / Blink** URL.
 
